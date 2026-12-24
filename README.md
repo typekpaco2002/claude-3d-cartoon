@@ -2,7 +2,7 @@
 
 A free Claude Code skill that makes vertical 3D cartoon shorts entirely in code: flat ink characters with thick outlines in a real, lit three.js world. No video generator, no 3D program, no image files.
 
-It comes from this video, where Claude Opus 5.6 makes a 50 second short about a cow with eyes on her butt: Max Teach AI on YouTube.
+It comes from this video, where Claude Opus 5.6 makes a 50 second short about a cow with eyes on her butt: https://youtu.be/xvUQ7FLXpeg (Max Teach AI on YouTube).
 
 ## What's inside
 - `style.md`: 39 rules for story, picture, camera and acting. The numbers were measured on ten shorts of this style with 10 to 37 million views each (December 2026).
