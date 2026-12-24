@@ -1,0 +1,31 @@
+film.html is the cartoon you made from story.md, and it's great. The cow, the stare and the lion in the mask made me laugh out loud. I exported it and measured it with exactly the same script I used on the ten shorts with 10 to 37 million views. Here is the difference, and below are my notes from watching it.
+
+Measured (ours / the ten, median):
+- the camera moves 70 % of the time / 48 %
+- 10 moments where the whole picture jumps within a frame or two / 1
+- saturation 146 / 117 (brightness is fine: 119 / 108)
+- the first thing that makes you ask "why?" is on screen at 1.6 s / at 0.0 s
+
+Notes. The word times, the mouth shapes and the story stay as they are.
+
+1. The first second decides everything. At 0.0 I see a person holding a board, and the eye only lands at 1.6. Start with one finished eye already on her butt, glaring at us, big and close, while the stamp is already flying in for the second one, which lands on "stamping". The loop has to work with that: at the end the first eye is just being finished.
+
+2. The camera never sits down. It glides nicely, but I need it to rest while a face does something. Get it down to about half of the time: hold still on the cow's "Is that it?", on the grin, on the stare, on "Oh, come on" and on the mask. When it does move, the move has a reason.
+
+3. The fast swings are too fast: 14.1, 32.1, 45.0 to 46.0 and 49.1 are three or four smeared frames, and I lose where I am. Give them 8 to 10 frames with a soft start and a soft landing, or melt the two pictures.
+
+4. The necks and legs look like loose parts. When the cow turns her head (5.0 to 7.6), her neck suddenly pops in front of her body and its round end is outlined on top of her shoulder. The lion's back legs in the wiggle (16 to 17) have the same problem. A body should have one outline around the whole shape, with only a short soft line where a limb begins.
+
+5. The binoculars (28.0 to 28.6) are almost a black screen for half a second. Start with the circles already big and let the light in faster.
+
+6. The impala shot (29 to 30.5) is a still picture. She drinks, an ear twitches, rings run over the water, the lion comes closer between two sips. Then her head shoots up exactly on "spotted".
+
+7. The 683 is the biggest moment of the story and from high up the eyes are just dots. Stay low between the cows first, so huge glowing eyes slide past us left and right as they switch on row by row, and only then rise up and show that it never ends. Then the zero.
+
+8. The mask is the best joke, so make sure nobody misses that it is a mask: cheap cardboard, a rubber band around his mane, crooked. Just before we leave him it slips down, we see his nervous face for a moment, and he pushes it back up.
+
+9. The places are a little empty. The morning needs life behind the characters: huts, washing on a line, chickens, smoke, dust in low sunlight, long shadows. Noon is too green and too loud, calm it down so the eyes are the loudest thing in the picture.
+
+Check it like last time with `python anim.py shot ...` and `python anim.py sheet ...`, both with --size 1080x1920. Leave everything I didn't mention alone.
+
+Make visuals look better.

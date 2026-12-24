@@ -1,0 +1,13 @@
+Turn story.md into the finished cartoon short, vertical 1080x1920. style.md is the rule book for the look, the camera and the acting. The voice is recorded: timing.json has the total length, the start and end of every single word, and the mouth shapes for the lines the characters say themselves (Rhubarb alphabet: A and X closed, B slightly open with teeth, C open, D wide open, E rounded, F small and pursed, G teeth on the lip, H tongue up). Those word times win over the times in story.md.
+
+The look: a real 3D world built in three.js, with real light, soft shadows, depth and a camera that travels through it. The characters are flat cartoon drawings standing in that world: big round heads, simple faces, thick black outlines, thin arms and legs for the people, and they always face the camera enough to be read. They catch the scene's light and throw a real shadow, so they belong there. All characters are ours and shouldn't look like anybody else's.
+
+Write it as film.html plus as many .js files next to it as you like. It must define window.renderAt(seconds), which draws the exact frame for that moment from 0 to the end, always the same picture for the same second, so I can export it frame by frame. three.js is in three/ (three.module.js, addons), no internet and no image files: draw every texture, face and sign in code. No captions and no sound, I add both later, so keep the band around 70 % of the height free of anything important.
+
+What matters most:
+- Every joke has to be readable with the sound off: write yours here, one after another.
+- Every word that names an action happens on that word. Nobody just stands and waits.
+- It never feels like a slideshow. The picture changes about every 2.7 seconds, but there are almost no hard cuts: the camera flies, slides or passes through something, or two pictures melt over 3 to 6 frames.
+- Rich places, not empty planes: grass, dust, trees, fences, hills, sky, things close to the lens. Four clearly different kinds of light.
+
+You can run `python scripts/anim.py shot film.html 0,2.5,5 --size 1080x1920` to render any second to a PNG in frames/, and `python scripts/anim.py sheet film.html 7 9 12 --size 1080x1920` to get 12 frames between second 7 and 9 on one picture. Look at every shot and at every scene change, close enough in time to check the movement, and fix what looks wrong. It's done when it's a film I could publish.

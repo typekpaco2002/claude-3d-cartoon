@@ -1,0 +1,16 @@
+style.md is a rule book made from ten shorts with 10 to 37 million views each. I need a story for my own short in that style, 45 to 60 seconds, vertical.
+
+Find three true stories. Search the web and check them. Each one is a small invention or trick that looks stupid or impossible at first and turns out to be brilliant, and a ten-year-old can understand why it works from the picture alone. For each one: two or three sentences, the one thing that makes people laugh, and the source for every fact.
+
+Rules for the choice:
+- Nothing you know from another animated short.
+- At most four characters who matter, and at most four places. Everything has to be buildable in code out of simple shapes, and it should look great in 3D.
+- No war, no real person made to look bad, nothing that needs an explanation of politics.
+- Say plainly which part is a documented fact and which part is a story people tell. Don't use anything you can only find in one weak source, unless the narrator can honestly say "the story goes".
+
+Then pick the one you'd watch to the end, say why in one sentence, and write it into story.md:
+- The full narration, one narrator who also does the voices of the characters, the way a person tells it to a friend. The first sentence starts in the middle of something strange. No "Did you know". No lists of three. The last line is a joke or a turn, and it runs back into the first line, because the short loops.
+- A shot list: shot number, the narration words it covers, where we are, what each character does and feels, what the camera does, and how this shot becomes the next one.
+- Every date, number and name you use, with its source.
+
+Give me the three ideas, your pick and the full narration in your answer.
